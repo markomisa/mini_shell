@@ -1,0 +1,4 @@
+build/
+mini_shell
+*.exe
+.DS_Store
