@@ -31,7 +31,7 @@ Build Steps
 
 Clone the Repository:
 
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/markomisa/mini_shell.git
 cd mini-shell
 
 
